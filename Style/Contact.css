@@ -1,19 +1,25 @@
+/* RESET */
+
+
 body {
-  background: #f5f5f5;
-  padding-top: 120px;
+  height: 2000px;
   margin: 0;
-    overflow-x: hidden; /* disables horizontal scroll */
+  padding: 0;
   font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
+  color: #e5e7eb;
 }
 
-/* ---------------- NAVBAR FIX ---------------- */
+/* NAVBAR WRAPPER */
 .navbar {
   width: 100%;
   position: fixed;
   top: 0;
-  z-index: 9999;
-  background: #ffff;
+  z-index: 999;
   padding: 25px 0;
+    backdrop-filter: blur(12px);
+      background: rgba(17, 24, 39, 0.65);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
   transition: 0.3s ease-in-out;
 }
 
@@ -26,6 +32,8 @@ body {
   align-items: center;
   justify-content: space-between;
 }
+
+/* ---------------- LOGO LEFT ---------------- */
 .logo a {
   display: block;
   width: 200px;       /* adjust logo width */
@@ -34,108 +42,96 @@ body {
   text-indent: -9999px; /* hide text if any */
 }
 
-.nav-links { display: flex; gap: 40px; list-style: none; }
-
-.nav-links a {
-  text-decoration: none;
-  color: black;
-  font-size: 16px;
-  font-weight: 600;
-  padding-bottom: 5px;
-  border-bottom: 2px solid transparent;
-  transition: 0.3s;
+/* ---------------- CENTER MENU ---------------- */
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  align-items: center;
 }
 
+.nav-links a {
+  font-size: 16px;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 4px;
+  transition: 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
 
 
 .nav-links a:hover,
 .nav-links a.active {
   border-bottom: 2px solid #f59e0b;
+ 
 }
 
+/* ---------------- RIGHT WHATSAPP NUMBER ---------------- */
 .whatsapp-number {
+  text-decoration: none;
   background: linear-gradient(45deg, #f59e0b, #fbbf24);
   padding: 8px 16px;
-  border-radius: 6px;
-  color: black;
+  color: #111;
   font-weight: 600;
-  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.3s;
 }
 
-/* HAMBURGER */
+.whatsapp-number:hover {
+  filter: brightness(0.9);
+}
+
+/* ---------------- MOBILE RESPONSIVE ---------------- */
 .hamburger {
-  width: 30px;
+  width: 28px;
   height: 22px;
   display: none;
   flex-direction: column;
   justify-content: space-between;
   cursor: pointer;
+  color: white;
 }
 
 .hamburger span {
   width: 100%;
   height: 3px;
-  background: black;
-  transition: 0.3s ease;
+    backdrop-filter: blur(12px);
+      background: rgba(17, 24, 39, 0.65);
 }
 
-/* HAMBURGER ANIMATION */
-.hamburger.active span:nth-child(1) {
-  transform: rotate(45deg) translateY(8px);
+.navbar.scrolled .hamburger span {
+  background: #111;
 }
 
-.hamburger.active span:nth-child(2) {
-  opacity: 0;
-}
-
-.hamburger.active span:nth-child(3) {
-  transform: rotate(-45deg) translateY(-8px);
-}
-
-/* MOBILE MENU */
 .mobile-menu {
-  position: fixed;
-  top: 75px;
-  right: -100%;
+  display: none;
   width: 100%;
-  background: white;
+    backdrop-filter: blur(12px);
+      background: rgba(17, 24, 39, 0.65);
+  padding: 20px 0;
   list-style: none;
-  padding: 25px 0;
-  transition: 0.4s ease;
-  text-align: center;
-}
-
-.mobile-menu.active {
-  right: 0;
 }
 
 .mobile-menu li {
-  margin: 15px 0;
+  padding: 12px 20px;
 }
 
 .mobile-menu a {
-  color: black;
+  color: white;
+  font-size: 17px;
   text-decoration: none;
-  font-size: 18px;
-  transition: 0.3s ease;
 }
 
-.mobile-menu a:hover {
-  color: #fbbf24;
-}
-
-/* MOBILE WHATSAPP */
 .whatsapp-mobile {
-  background-color: #f59e0b;
-  color:black !important;
-  font-weight: 600;
-  border: 1px solid #f59e0b;
-  padding: 10px 15px;
-  border-radius: 8px;
+  background: linear-gradient(45deg, #f59e0b, #fbbf24);
+  padding: 10px 14px;
+  border-radius: 6px;
   display: inline-block;
-  margin-top: 10px;
+  font-weight: 600;
+  margin: 10px 0 0 20px;
 }
-
 /* RESPONSIVE */
 @media (max-width: 900px) {
   .nav-links,
@@ -148,25 +144,24 @@ body {
   }
 }
 /* SPACE FOR EXISTING NAVBAR */
-.navbar-space {
-    margin-top: 120px; /* change if your navbar is taller or smaller */
-}
+
 
 .contact-page {
   font-family: Arial, sans-serif;
-  background: #f9fafb;
+  background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
 }
 
 /* HERO */
 .contact-hero {
   text-align: center;
   padding: 70px 20px 40px;
+  margin-top: 100px;
 }
 
 .contact-hero h2 {
   font-size: 34px;
-  color: #111827;
-  margin-bottom: 12px;
+  color: white;
+  
 }
 
 .contact-hero p {
@@ -184,7 +179,7 @@ body {
 }
 
 .contact-form {
-  background: #ffffff;
+  background: rgba(255,255,255,0.05);
   padding: 45px;
   border-radius: 12px;
   box-shadow: 0 15px 35px rgba(0,0,0,0.06);
@@ -223,7 +218,7 @@ body {
 
 /* LOCATION WRAPPER */
 .location-wrapper {
-  background: #f3f4f6;
+ background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
   padding: 80px 20px;
 }
 
@@ -236,7 +231,7 @@ body {
 
 .location-header h3 {
   font-size: 30px;
-  color: #111827;
+  color: white;
   margin-bottom: 10px;
 }
 
@@ -255,7 +250,7 @@ body {
 }
 
 .branch-card {
-  background: #ffffff;
+ background: rgba(255,255,255,0.05);
   padding: 30px;
   border-radius: 14px;
   text-align: left;
@@ -271,7 +266,7 @@ body {
 
 .branch-card p {
   font-size: 14px;
-  color: #4b5563;
+  color: #c7c9cb;
   line-height: 1.6;
   margin-bottom: 10px;
 }
@@ -347,15 +342,13 @@ body {
     margin-bottom: 60px; /* mobile spacing */
   }
 }
-
-
-
 /* FOOTER BASE */
 .footer {
-    background: #f3f4f6;
+     background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
     padding: 60px 20px 20px;
-    color: #111827;
-    
+    color: white;
 }
 
 .footer-container {
@@ -383,6 +376,10 @@ body {
   text-indent: -9999px; /* hide text if any */
 }
 
+
+.footer-logo-text .word1 { color: #111827; }
+.footer-logo-text .word2 { color: #f59e0b; }
+
 /* ABOUT */
 .footer-about {
     margin: 15px 0 25px;
@@ -394,7 +391,7 @@ body {
 .footer-col h3 {
     font-size: 20px;
     margin-bottom: 18px;
-    color: #000;
+    color: white;
     font-weight: 700;
 }
 
@@ -404,7 +401,7 @@ body {
 .footer-col ul li { margin-bottom: 10px; }
 
 .footer-col ul li a {
-    color: #111827;
+    color: white;
     text-decoration: none;
     transition: 0.3s ease;
 }
@@ -548,4 +545,3 @@ body {
     font-size: 20px;
   }
 }
-

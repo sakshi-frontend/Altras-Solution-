@@ -6,8 +6,9 @@ body {
   height: 2000px;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
   font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
+  color: #e5e7eb;
 }
 
 /* NAVBAR WRAPPER */
@@ -17,7 +18,8 @@ body {
   top: 0;
   z-index: 999;
   padding: 25px 0;
-  background: #ffffff;
+    backdrop-filter: blur(12px);
+      background: rgba(17, 24, 39, 0.65);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
   transition: 0.3s ease-in-out;
 }
@@ -51,7 +53,7 @@ body {
 
 .nav-links a {
   font-size: 16px;
-  color: black;
+  color: white;
   font-weight: 700;
   text-decoration: none;
   padding-bottom: 4px;
@@ -90,12 +92,14 @@ body {
   flex-direction: column;
   justify-content: space-between;
   cursor: pointer;
+  color: white;
 }
 
 .hamburger span {
   width: 100%;
   height: 3px;
-  background: white;
+    backdrop-filter: blur(12px);
+      background: rgba(17, 24, 39, 0.65);
 }
 
 .navbar.scrolled .hamburger span {
@@ -105,7 +109,8 @@ body {
 .mobile-menu {
   display: none;
   width: 100%;
-  background: white;
+    backdrop-filter: blur(12px);
+      background: rgba(17, 24, 39, 0.65);
   padding: 20px 0;
   list-style: none;
 }
@@ -115,7 +120,7 @@ body {
 }
 
 .mobile-menu a {
-  color: #111;
+  color: white;
   font-size: 17px;
   text-decoration: none;
 }
@@ -280,7 +285,7 @@ body {
 /* COUNTER SECTION */
 .counter-section {
   padding: 80px 20px;
-  background: #f9fafb;
+   background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
 }
 
 .counter-header {
@@ -293,7 +298,7 @@ body {
   font-size: 36px;
   font-weight: 700;
   margin-bottom: 12px;
-  color: #111827;
+  color: white;
 }
 
 .counter-header h2 span {
@@ -315,7 +320,7 @@ body {
 }
 
 .counter-box {
-  background: #ffffff;
+   background: rgba(255,255,255,0.05);
   padding: 35px 20px;
   border-radius: 14px;
   text-align: center;
@@ -338,7 +343,7 @@ body {
 .counter-box p {
   font-size: 15px;
   font-weight: 500;
-  color: #374151;
+  color: white;
 }
 
 
@@ -346,7 +351,8 @@ body {
 .about-section {
   width: 100%;
   padding: 80px 0;
-  background: #ffffff;
+  background: rgba(255,255,255,0.05);
+ 
 }
 
 .about-container {
@@ -359,7 +365,7 @@ body {
 .about-title {
   font-size: 38px;
   font-weight: 800;
-  color: #111827;
+  color: white;
   margin-bottom: 20px;
   letter-spacing: 1px;
 }
@@ -367,7 +373,7 @@ body {
 /* PARAGRAPH */
 .about-text {
   font-size: 18px;
-  color: #444;
+  color:#d1d5db;
   max-width: 800px;
   margin: 0 auto 50px auto;
   line-height: 1.7;
@@ -382,7 +388,7 @@ body {
 
 /* FEATURE BOX */
 .feature-box {
-  background: #ffffff;
+  background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
   padding: 30px 25px;
   border-radius: 16px;
   box-shadow: 0 4px 18px rgba(0,0,0,0.08);
@@ -407,14 +413,14 @@ body {
 .feature-box h3 {
   font-size: 22px;
   font-weight: 700;
-  color: #111827;
+  color: white;
   margin-bottom: 10px;
 }
 
 /* BOX PARAGRAPH */
 .feature-box p {
   font-size: 16px;
-  color: #555;
+  color: #d1d5db;
   line-height: 1.6;
 }
 
@@ -433,13 +439,13 @@ body {
 /* SERVICES SECTION */
 .services-section {
     padding: 80px 10%;
-    background: #f9fafb;
+    background: rgba(255,255,255,0.05);
 }
 
 .services-heading h2 {
     text-align: center;
     font-size: 36px;
-    color: #111827;
+    color: white;
     margin-bottom: 10px;
     font-weight: 700;
 }
@@ -447,7 +453,7 @@ body {
 .services-heading p {
     text-align: center;
     font-size: 16px;
-    color: #4b5563;
+    color: #d1d5db;
     margin-bottom: 50px;
 }
 
@@ -459,7 +465,7 @@ body {
 
 /* SERVICE BOX */
 .service-box {
-    background: #fff;
+    background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
     padding: 30px;
     border-radius: 12px;
     text-align: center;
@@ -482,14 +488,14 @@ body {
 
 .service-box h3 {
     font-size: 20px;
-    color: #111827;
+    color: white;
     margin-bottom: 10px;
     font-weight: 600;
 }
 
 .service-box p {
     font-size: 15px;
-    color: #4b5563;
+    color:#d1d5db ;
     margin-bottom: 15px;
 }
 
@@ -544,7 +550,7 @@ body {
 /* TRAINING SECTION – MATCH COUNTER SPACING & EQUAL HEIGHT */
 .training-section {
   padding: 80px 20px;  /* same as counter section */
-  background: #f9fafb;
+  background: rgba(255,255,255,0.05);
 }
 
 .training-heading {
@@ -556,7 +562,7 @@ body {
 .training-heading h2 {
   font-size: 36px;
   font-weight: 700;
-  color: #111827;
+  color: white;
   margin-bottom: 12px;
 }
 
@@ -585,7 +591,7 @@ body {
 .training-box {
   flex: 1 1 calc(25% - 22.5px); /* 4 boxes in one row, adjusts for gap */
   min-width: 260px;               /* prevent boxes from being too narrow */
-  background: #ffffff;
+  background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
   border-radius: 14px;
   display: flex;
   flex-direction: column;
@@ -609,7 +615,7 @@ body {
 .training-box h3 {
   font-size: 20px;
   font-weight: 700;
-  color: #111827;
+  color: white;
   margin: 18px 20px 10px;
 }
 
@@ -631,7 +637,7 @@ body {
 
 .key-features li {
   font-size: 14px;
-  color: #374151;
+  color: white;
   margin-bottom: 6px;
   padding-left: 18px;
   position: relative;
@@ -715,20 +721,20 @@ body {
 .success-section {
     width: 100%;
     padding: 80px 10%;
-    background: #f9fafb;
+   background: rgba(255,255,255,0.05);
     text-align: center;
 }
 
 .success-title {
     font-size: 36px;
-    color: #111827;
+    color: white;
     font-weight: 700;
     margin-bottom: 10px;
 }
 
 .success-subtitle {
     font-size: 16px;
-    color: #4b5563;
+    color: #9ea8b6;
     margin-bottom: 50px;
 }
 
@@ -741,7 +747,7 @@ body {
 
 /* BOX */
 .success-box {
-    background: #ffffff;
+    background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
     padding: 30px 25px;
     border-radius: 14px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.08);
@@ -766,7 +772,7 @@ body {
 /* REVIEW TEXT */
 .review {
     font-size: 15px;
-    color: #4b5563;
+    color: white;
     line-height: 1.6;
     margin: 15px 0 20px;
 }
@@ -775,12 +781,12 @@ body {
 .student-name {
     font-size: 18px;
     font-weight: 700;
-    color: #111827;
+    color: white;
 }
 /* COURSE NAME */
 .course-name {
     font-size: 14px;
-    color: #6b7280;
+    color: #b4bac6;
     font-weight: 500;
 }
 .success-box {
@@ -807,7 +813,7 @@ body {
     }
 }
 .partners-section {
-    background: #ffffff;
+    background: rgba(255,255,255,0.05);
     padding: 60px 0;
     text-align: center;
 }
@@ -815,7 +821,7 @@ body {
 .partners-section h2 {
     font-size: 32px;
     margin-bottom: 40px;
-    color: #111827;
+    color: white;
     font-weight: 700;
 }
 
@@ -1004,9 +1010,11 @@ body {
 }
 /* FOOTER BASE */
 .footer {
-    background: #f3f4f6;
+     background: linear-gradient(135deg, #111827, #0f172a, #1e293b);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
     padding: 60px 20px 20px;
-    color: #111827;
+    color: white;
 }
 
 .footer-container {
@@ -1049,7 +1057,7 @@ body {
 .footer-col h3 {
     font-size: 20px;
     margin-bottom: 18px;
-    color: #000;
+    color: white;
     font-weight: 700;
 }
 
@@ -1059,7 +1067,7 @@ body {
 .footer-col ul li { margin-bottom: 10px; }
 
 .footer-col ul li a {
-    color: #111827;
+    color: white;
     text-decoration: none;
     transition: 0.3s ease;
 }
